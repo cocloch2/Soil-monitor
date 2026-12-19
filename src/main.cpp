@@ -7,7 +7,7 @@ char ssid[] = SSID;
 char pass[] = PASSWORD;
 
 // Server settings
-const char server[] = IP;   // or an IP like "192.168.1.50"
+const char server[] = IP;
 const int  port     = PORT;
 const char path[]   = "/api/moisture";
 
